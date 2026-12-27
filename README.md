@@ -5,7 +5,9 @@
 <h1 align="center">Pet Cursor</h1>
 <p align="center">让一只小猫陪你一起使用电脑 🐾</p>
 <p align="center">
-  <a href="https://github.com/STDwang/Pet-Cursor-Desktop-Release/releases/latest"><strong>⬇ 下载最新版</strong></a>
+  <a href="https://pet.penpen.kdns.fr"><strong>🐾 在线试玩网页版</strong></a>
+  ·
+  <a href="https://github.com/STDwang/Pet-Cursor-Desktop-Release/releases/latest"><strong>⬇ 下载桌面版</strong></a>
   ·
   <a href="https://github.com/STDwang/Pet-Cursor-Desktop-Release/releases">查看所有版本</a>
 </p>
